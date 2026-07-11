@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <meta name="description" content="Uber Tracker: Controla tus ingresos netos, calcula gastos de combustible y maximiza tus ganancias semanales manejando.">
+    <meta name="keywords" content="Uber, taxistas, conductores, ganancias, control de gastos, nafta, finanzas de conductores">
+    <meta name="author" content="Mariano Popolo">
+    
+    <title>Uber Tracker - Control de Ingresos para Conductores</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <strong>Uber Tracker</strong>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#problema">El Problema</a></li>
+                <li><a href="#solucion">La Solución</a></li>
+                <li><a href="#beneficios">Beneficios</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero">
+            <h1>Maximiza tus ganancias al volante</h1>
+            <p>La herramienta definitiva para conductores de Uber que quieren trackear ingresos, controlar gastos de combustible y exprimir su rendimiento semanal.</p>
+            <button type="button">Empezar gratis</button>
+        </section>
+
+        <section id="problema">
+            <h2>¿Sabes cuánto estás ganando realmente netos?</h2>
+            <p>Muchos conductores miran la facturación bruta, pero olvidan restar la comisión, la nafta y el desgaste del auto. Uber Tracker te da el número real.</p>
+        </section>
+
+        <section id="beneficios">
+            <h2>Por qué elegir Uber Tracker</h2>
+            <ul>
+                <li><strong>Control de Gasto Real:</strong> Registra cada carga de combustible.</li>
+                <li><strong>Métricas Semanales:</strong> Gráficos claros de tus horas más rentables.</li>
+            </ul>
+        </section>
+
+        <section id="rendimiento">
+            <h2>Simulación de Rendimiento Semanal</h2>
+            <p>Mirá la diferencia entre manejar a ciegas y trackear tus gastos reales con Uber Tracker:</p>
+            
+            <!-- TABLA DEL TEMA 2 -->
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Día Semanal</th>
+                        <th>Horas Conducidas</th>
+                        <th>Facturación Bruta</th>
+                        <th>Gasto Nafta/Comisión</th>
+                        <th>Ganancia Neta Real</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Lunes</td>
+                        <td>6 hs</td>
+                        <td>$45.000</td>
+                        <td>$18.000</td>
+                        <td><strong>$27.000</strong></td>
+                    </tr>
+                    <tr>
+                        <td>Miércoles</td>
+                        <td>8 hs</td>
+                        <td>$65.000</td>
+                        <td>$22.000</td>
+                        <td><strong>$43.000</strong></td>
+                    </tr>
+                    <tr>
+                        <td>Viernes (Hora Pico)</td>
+                        <td>5 hs</td>
+                        <td>$55.000</td>
+                        <td>$15.000</td>
+                        <td><strong>$40.000</strong></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="contacto">
+            <h2>¿Quieres acceso anticipado? Contáctanos</h2>
+            <p>Déjanos tus datos para sumarte a la versión beta privada de Uber Tracker y empezar a optimizar tus viajes.</p>
+            
+            <form action="#" method="POST">
+                <div>
+                    <label for="nombre">Nombre Completo:</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Ej. Mariano Popolo" required>
+                </div>
+
+                <div>
+                    <label for="correo">Correo Electrónico:</label>
+                    <input type="email" id="correo" name="correo" placeholder="correo@ejemplo.com" required>
+                </div>
+
+                <div>
+                    <label for="ciudad">¿En qué ciudad manejas?:</label>
+                    <select id="ciudad" name="ciudad">
+                        <option value="rosario">Rosario</option>
+                        <option value="buenos-aires">Buenos Aires</option>
+                        <option value="cordoba">Córdoba</option>
+                        <option value="mendoza">Mendoza</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="mensaje">Mensaje o Sugerencia:</label>
+                    <textarea id="mensaje" name="mensaje" rows="4" placeholder="Cuéntanos qué herramienta te gustaría que incluyamos..."></textarea>
+                </div>
+
+                <button type="submit">Enviar Solicitud</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Uber Tracker - UTN Formación Frontend. Desarrollado por Mariano Popolo.</p>
+    </footer>
+
+</body>
+</html>
