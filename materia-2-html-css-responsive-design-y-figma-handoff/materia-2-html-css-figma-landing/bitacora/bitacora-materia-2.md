@@ -5,7 +5,7 @@ Aprender a maquetar interfaces web profesionales, responsivas y accesibles basá
 
 Esta bitácora registra el avance clase por clase de la Materia 2 del Programa Complementario de Formación Frontend.
 
-Clase 1 - Entorno Cloud y Estructura Semántica Básica
+### Clase 1 - Entorno Cloud y Estructura Semántica Básica
 En esta clase se trabajó la configuración del entorno de desarrollo remoto y el uso de etiquetas semánticas para estructurar la base de la landing page de Uber Tracker.
 Aprendizajes principales
 * Configuración y uso de GitHub Codespaces como entorno de desarrollo en la nube.
@@ -15,7 +15,7 @@ Evidencia generada
 * Archivo clases/clase-01-html-semantico.md creado.
 * Estructura inicial del proyecto dentro de practica/practica-01-estructura-html/index.html.
 
-Clase 2 - Formularios, Tablas y Metadatos de SEO
+### Clase 2 - Formularios, Tablas y Metadatos de SEO
 En esta clase se implementaron elementos avanzados de captura de datos, organización de información compleja y metadatos para optimización en motores de búsqueda.
 Aprendizajes principales
 * Configuración del bloque head con metadatos técnicos (description, keywords, author) para SEO básico.
@@ -26,7 +26,7 @@ Evidencia generada
 * Archivo clases/clase-02-formularios-seo.md creado.
 * Sección de contacto, formulario de alta y tabla de simulación de rendimiento semanal integrados en index.html.
 
-Clase 3 - CSS Base y Variables Globales
+### Clase 3 - CSS Base y Variables Globales
 En esta clase se desvinculó el diseño del archivo estructural enlazando una hoja de estilos externa, se definieron variables de identidad visual y se aplicaron reglas de Box Model a contenedores, tablas y formularios.
 Aprendizajes principales
 * Creación y enlace de archivos CSS externos mediante la etiqueta link en el head.
@@ -42,7 +42,7 @@ Evidencia generada
 - **Aprendizaje técnico:** Activación de contenedores flexibles (`display: flex`), control de distribución espacial (`justify-content: space-between`), inversión de ejes (`flex-direction: column`), alineación horizontal (`align-items: center`) y sobreescritura de herencia en elementos individuales (`align-self: center`).
 - **Estado de comprensión:** Validado 100% de forma práctica en el entorno local.
 
-Clase 5 (14/07/2026) - Tema 7: Layout con CSS Grid
+### Clase 5 (14/07/2026) - Tema 7: Layout con CSS Grid
 🧱 Logro: Estructuración bidimensional elástica de la sección de funcionalidades de Uber Tracker en dos columnas y dos filas.
 
 📊 Aprendizaje técnico: Activación del motor de renderizado con display: grid, definición de columnas proporcionales con grid-template-columns: 1fr 1fr y distribución del espacio con gap: 20px. Integración de Flexbox dentro de Grid para el contenido interno de las tarjetas.
