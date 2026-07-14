@@ -41,3 +41,12 @@ Evidencia generada
 - **Logro:** Maquetación responsiva y flexible del Header (Navbar), la sección de Beneficios (Cards) y la sección de bienvenida (Hero) de la Landing Page de Uber Tracker.
 - **Aprendizaje técnico:** Activación de contenedores flexibles (`display: flex`), control de distribución espacial (`justify-content: space-between`), inversión de ejes (`flex-direction: column`), alineación horizontal (`align-items: center`) y sobreescritura de herencia en elementos individuales (`align-self: center`).
 - **Estado de comprensión:** Validado 100% de forma práctica en el entorno local.
+
+Clase 5 (14/07/2026) - Tema 7: Layout con CSS Grid
+🧱 Logro: Estructuración bidimensional elástica de la sección de funcionalidades de Uber Tracker en dos columnas y dos filas.
+
+📊 Aprendizaje técnico: Activación del motor de renderizado con display: grid, definición de columnas proporcionales con grid-template-columns: 1fr 1fr y distribución del espacio con gap: 20px. Integración de Flexbox dentro de Grid para el contenido interno de las tarjetas.
+
+🗄️ Control de Git: Creación del Issue #1, uso de ramas y resolución administrativa de la fusión directa en la rama main de GitHub.
+
+💻 Estado de comprensión: Validado 100% de forma práctica en el entorno local.
