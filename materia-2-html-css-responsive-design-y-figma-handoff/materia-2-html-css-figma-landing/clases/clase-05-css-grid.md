@@ -1,7 +1,3 @@
-¡De una, Mariano! Acá tenés la **Clase 5** completa, detallada al máximo nivel técnico y estructurada en un solo bloque de código Markdown para que la copies y la pegues directamente en tu archivo `clases/clase-05-grid.md`.
-
-Este apunte incluye toda la teoría de maquetación bidimensional, la combinación con Flexbox y el flujo de Git profesional con el **Issue #1** que planificamos:
-
 ```markdown
 # 🧱 Clase 5: CSS Grid, Grillas Bidimensionales y Combinación de Layouts
 
