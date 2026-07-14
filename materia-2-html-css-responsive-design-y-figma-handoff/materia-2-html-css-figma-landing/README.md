@@ -75,6 +75,7 @@ clases/
   clase-02-formularios-seo.md
   clase-03-css-base.md
   clase-04-flexbox.md
+  clase-05-css-grid.md
 
 practicas/
     index.html
